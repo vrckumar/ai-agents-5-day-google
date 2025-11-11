@@ -1,0 +1,10 @@
+[project]
+name = "ai-agents-5-day-google"
+version = "0.1.0"
+description = "Copy of '5-Day AI Agents Intensive Course with Google' for my personal excercise. - https://www.kaggle.com/learn-guide/5-day-agents"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-adk>=1.18.0",
+    "notebook>=7.4.7",
+]
